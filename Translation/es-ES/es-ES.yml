@@ -202,14 +202,14 @@ es-ES:
   00x0300020000010002: 'La temperatura de la boquilla es anormal, el calentador puede estar en circuito abierto.'
   00x0300020000010003: 'La temperatura de la boquilla es anormal, el calentador está sobrecalentado.'
   00x0300020000010004: 'The right nozzle temperature control is abnormal.  The hotend might have structural damage.'
-  00x0300020000010006: 'La temperatura de la boquilla es anormal, el sensor puede estar en cortocircuito.'
+  00x0300020000010006: "La temperatura de la boquilla es anormal; el sensor puede estar en cortocircuito. Compruebe que el conector esté bien conectado."
   00x0300020000010007: 'La temperatura de la boquilla es anormal, el sensor puede estar en circuito abierto.'
   00x0300020000010008: 'The right extruder nozzle temperature is abnormal and cannot reach the set value. This may be caused by an improperly installed nozzle silicone sock.'
   00x0300020000010009: 'Nozzle temperature control is abnormal. The hot end may not be installed. To heat the heating assembly without the hotend, enable Maintenance Mode in the settings.'
   00x030002000001000B: 'The right extruder nozzle temperature control is abnormal, possibly due to the hotend not being properly installed or a malfunction of the wireless temperature measurement board.'
-  00x0300030000010001: 'La velocidad del ventilador del hotend es demasiado lenta o está parada.'
-  00x0300030000020002: 'La velocidad del ventilador del hotend es lenta.'
-  00x0300040000020001: 'La velocidad del ventilador de refrigeración de la pieza es demasiado lenta o está parado.'
+  00x0300030000010001: "El ventilador de refrigeración del hotend gira demasiado despacio o está parado. Puede estar atascado o tener el conector mal conectado."
+  00x0300030000020002: "El ventilador de refrigeración del hotend gira despacio. Puede estar obstruido. Compruebe si hay residuos y límpielo si es necesario."
+  00x0300040000020001: "El ventilador de refrigeración de la pieza gira demasiado despacio o está parado. Puede estar atascado o tener el conector mal conectado."
   00x0300050000010001: 'The motor driver is overheating. Its radiator may be loose, or its cooling fan may be damaged.'
   00x0300060000010001: 'Motor-%s tiene un circuito abierto. Puede haber una conexión suelta o el motor puede haber fallado.'
   00x0300060000010002: 'Motor-%s tiene un cortocircuito. Es posible que haya fallado.'
@@ -223,10 +223,10 @@ es-ES:
   00x0300090000020004: 'The extrusion resistance is abnormal. The extruder may be clogged or there may be filament stuck in the toolhead, or the externally mounted filament may be tangled.'
   00x0300090000020005: 'The extruder is extruding abnormally. It may be clogged, or the filament may be too thin, causing the extruder to slip, or the externally mounted filament may be tangled.'
   00x0300090000030007: 'Filament extrusion anomaly detected. Automatically retrying recovery, please wait.'
-  00x03000A0000010001: 'La sensibilidad del sensor de fuerza del lecho térmico %s es demasiado alta.'
-  00x03000A0000010002: 'La sensibilidad del sensor de fuerza de la cama caliente %s es baja.'
-  00x03000A0000010003: 'La sensibilidad del sensor de fuerza de la cama caliente %s es demasiado baja.'
-  00x03000A0000010004: 'Se ha detectado una perturbación externa al comprobar la sensibilidad del sensor de fuerza %s. La bandeja de la cama caliente puede haber tocado algo fuera de la cama caliente.'
+  00x03000A0000010001: "El sensor de fuerza %s de la cama caliente es demasiado sensible. Puede estar atascado entre el brazo de deformación y el soporte de la cama, o el tornillo de ajuste puede estar demasiado apretado."
+  00x03000A0000010002: "La señal del sensor de fuerza %s de la cama caliente es débil. El sensor puede estar averiado o tener una mala conexión eléctrica."
+  00x03000A0000010003: "La señal del sensor de fuerza %s de la cama caliente es demasiado débil. La conexión eléctrica con el sensor puede estar interrumpida."
+  00x03000A0000010004: "Se ha detectado una perturbación externa en el sensor de fuerza %s. La placa de la cama caliente puede haber tocado algún elemento fuera de la cama."
   00x03000A0000010005: 'El sensor de fuerza %s ha detectado una fuerza continua inesperada.'
   00x03000D0000010003: 'La bandeja de impresión no está colocada correctamente. Por favor, ajústela.'
   00x03000D0000010004: 'La bandeja de impresión no está colocada correctamente. Por favor, ajústela.'
@@ -237,22 +237,22 @@ es-ES:
   00x03000D0000010009: 'La bandeja de impresión no está colocada correctamente. '
   00x03000D000001000A: 'La bandeja de impresión no está colocada correctamente. Por favor, ajústela.'
   00x03000D0000020001: 'Homing anormal del cabezal.'
-  00x03000D000001000B: 'El motor del eje Z parece haberse atascado al moverse hacia arriba.'
+  00x03000D000001000B: "El motor del eje Z parece atascarse durante el movimiento. Compruebe si hay objetos extraños en las guías deslizantes o en las poleas de la correa dentada del eje Z."
   00x03000D0000020003: 'The build plate may not be properly placed. If this message appears repeatedly, please check the Wiki for more explanations.'
-  00x03000F0000010001: 'Los datos del acelerómetro no están disponibles.'
+  00x03000F0000010001: "Se han detectado datos anormales del acelerómetro. Pruebe a reiniciar la impresora."
   00x0300100000020001: 'La frecuencia de resonancia del eje %s es baja. La correa dentada puede estar suelta'
-  00x0300100000020002: 'El modo de resonancia mecánica de 1er orden del eje %s difiere mucho de la última calibración, por favor vuelva a ejecutar la calibración de la máquina más tarde.'
+  00x0300100000020002: "La frecuencia de resonancia del eje X difiere considerablemente de la última calibración. Limpie el raíl lineal del eje X y realice una calibración después de imprimir."
   00x0300110000020002: 'The resonance frequency of the Y-axis differs greatly from the last calibration. Please clean the Y-axis liner rod and conduct a calibration after printing.'
   00x0300120000020001: 'La cubierta frontal del cabezal se ha caído.'
   00x0300130000010001: 'El sensor de corriente del Motor-%s es anormal. Esto puede ser causado por un fallo del circuito de muestreo de hardware.'
   00x0300160000010001: 'The extruder servo motor''s current sensor is abnormal. A failure of the hardware sampling circuit may cause this.'
   00x0300170000010001: 'The hotend cooling fan speed is too slow or stopped. It may be stuck or the connector may not be plugged in properly.'
   00x0300170000020002: 'The hotend cooling fan speed is slow. It may be stuck and need cleaning.'
-  00x0300180000010001: 'El valor del sensor de fuerza de extrusión es bajo, la boquilla parece no estar instalada.'
-  00x0300180000010002: 'La sensibilidad del sensor de fuerza de extrusión es baja, el hotend puede no estar instalado correctamente.'
-  00x0300180000010003: 'El sensor de fuerza de extrusión no está disponible, el enlace entre el MC y el TH puede estar roto o el sensor está roto.'
-  00x0300180000010004: 'Los datos del sensor de fuerza de extrusión son anormales, el sensor debe estar roto.'
-  00x0300180000010005: 'El motor del eje Z parece haberse atascado durante el movimiento, por favor, compruebe si hay algún objeto extraño en los sliders Z o en las ruedas de la correa dentada Z.'
+  00x0300180000010001: "La frecuencia del sensor de fuerza de extrusión es demasiado baja. Puede que la boquilla no esté instalada o que su disipador de calor esté demasiado lejos del sensor."
+  00x0300180000010002: "La sensibilidad del sensor de fuerza de extrusión es baja; puede que la boquilla no esté instalada correctamente."
+  00x0300180000010003: "El sensor de fuerza de extrusión no está disponible; la conexión entre el MC y el TH puede estar interrumpida o el sensor puede estar averiado."
+  00x0300180000010004: "La señal del sensor de fuerza de extrusión es anormal. El sensor puede estar dañado o la comunicación MC-TH puede presentar una anomalía."
+  00x0300180000010005: "El giro del motor del eje Z está obstruido; compruebe si hay objetos extraños atascados en la guía deslizante o en la polea de la correa dentada del eje Z. Compruebe también que la placa de impresión esté bien colocada para evitar colisiones con las estructuras cercanas."
   00x0300180000010006: 'The heatbed leveling data is abnormal. Please check whether there are any foreign objects on the heatbed and Z slider. If so, please remove them and try again.'
   00x0300180000010007: 'The frequency of the extrusion force sensor is too high. The sensor may be damaged, or the nozzle heat sink may be too close to the sensor.'
   00x0300180000010008: 'The nozzle touches the heatbed abnormally. Please check whether there is filament residue on the nozzle or foreign matter where the nozzle touches the bed.'
@@ -263,8 +263,8 @@ es-ES:
   00x0300180000030009: 'Performing initial High-temperature Bed Leveling.'
   00x0300190000010001: 'El sensor de corriente de Foucault del eje Y no está disponible, el cable debe estar roto.'
   00x0300190000020002: 'La sensibilidad del sensor de corrientes de Foucault del eje Y es demasiado baja.'
-  00x03001A0000020001: 'La boquilla está envuelta en el filamento o la placa de impresión está mal colocada.'
-  00x03001A0000020002: 'El sensor de fuerza de extrusión detecta que la boquilla está obstruida.'
+  00x03001A0000020001: "La boquilla está cubierta de filamento o la placa de impresión está torcida."
+  00x03001A0000020002: "La boquilla está obstruida por filamento."
   00x03001A0000020003: 'The nozzle clumping sensor is malfunctioning; Please refer to the Wiki for troubleshooting.'
   00x03001A0000030004: 'Nozzle clumping detection timed out. The check has been skipped.'
   00x03001B0000010001: 'The signal of the heatbed acceleration sensor is weak. The sensor may have fallen off or been damaged.'
@@ -472,22 +472,22 @@ es-ES:
   00x0300E30000010001: 'The MOS tubes of the Hotend Holder motor drive board are short-circuited. If restarting the printer does not resolve the problem, please contact customer support.'
   00x0300E30000010002: 'MC communication with hotend holder motor driver failed. Please check if the connection cable is properly plugged in.'
   00x050001000001000A: 'The BirdsEye Camera is malfunctioning. Please try restarting the device. If the issue persists after multiple restarts, check the camera connection status or contact customer support.'
-  00x0500010000020001: 'El canal multimedia no funciona correctamente.'
-  00x0500010000020002: 'La cámara USB no está conectada.'
+  00x0500010000020001: "El canal multimedia no funciona correctamente. Reinicie la impresora. Si varios intentos fallan, póngase en contacto con el servicio de asistencia."
+  00x0500010000020002: "La cámara de vista en directo no está conectada. Compruebe las conexiones del hardware y los cables."
   00x0500010000020003: 'La cámara USB no funciona correctamente.'
-  00x0500010000030004: 'No hay espacio suficiente en la tarjeta SD.'
-  00x0500010000030005: 'Error en la tarjeta SD.'
-  00x0500010000030006: 'Tarjeta SD sin formatear.'
+  00x0500010000030004: "No hay espacio suficiente en la memoria USB; libere espacio."
+  00x0500010000030005: "La unidad USB está en modo de solo lectura. No se puede grabar vídeo ni timelapse. Consulte la Wiki para obtener ayuda."
+  00x0500010000030006: "La unidad USB no está formateada o no se puede escribir en ella; formatéela."
   00x0500010000030007: 'Unable to record time-lapse photography without USB flash drive inserted.'
   00x0500020000020001: 'Fallo en la conexión a Internet, por favor compruebe la conexión de red.'
-  00x0500020000020002: 'Fallo en el inicio de sesión del dispositivo.'
+  00x0500020000020002: "No se ha podido iniciar sesión en el dispositivo; compruebe los datos de su cuenta."
   00x0500020000020003: 'Failed to connect to the internet; please check the network connection.'
-  00x0500020000020004: 'Usuario no autorizado.'
+  00x0500020000020004: "Usuario no autorizado: compruebe los datos de su cuenta."
   00x0500020000020005: 'Fallo en la conexión a Internet, por favor compruebe la conexión de red.'
-  00x0500020000020006: 'El servicio Liveview no funciona correctamente.'
+  00x0500020000020006: "Error de la función de transmisión de vídeo. Compruebe la red e inténtelo de nuevo. Si el problema persiste, reinicie o actualice la impresora."
   00x0500020000020007: 'Liveview service login failed; please check your network connection.'
   00x0500020000020008: 'Time synchronization failed'
-  00x0500030000010001: 'El módulo MC no funciona correctamente. Reinicie el aparato.'
+  00x0500030000010001: "El módulo MC no funciona correctamente; reinicie el dispositivo o compruebe la conexión de sus cables."
   00x0500030000010002: 'El cabezal no funciona correctamente. Reinicie el aparato.'
   00x0500030000010003: 'El módulo AMS no funciona correctamente. Reinicie el aparato.'
   00x0500030000010004: 'The Filament Buffer module is malfunctioning. Please restart the device.'
@@ -497,7 +497,7 @@ es-ES:
   00x0500030000010008: 'A system hang occurred. Please restart the device.'
   00x0500030000010009: 'A system hang occurred. It has been recovered by automatic restart.'
   00x050003000001000A: 'El estado del sistema es anómalo. Restaure la configuración de fábrica.'
-  00x050003000001000B: 'La pantalla no funciona correctamente.'
+  00x050003000001000B: "La pantalla no funciona correctamente; reinicie el dispositivo."
   00x050003000001000C: 'The MC motor controller module is malfunctioning. Please power off, check the connection, and restart the device.'
   00x050003000001000D: 'The induction hotend rack is malfunctioning. Please power off, check the connection, and restart the device.'
   00x050003000001000E: 'Some external modules are incompatible with the printer''s firmware version, which may affect normal operation. Please go to the '
@@ -524,7 +524,7 @@ es-ES:
   00x050004000001004F: 'Unknown module detected, please try updating the firmware to the latest version.'
   00x0500040000010051: 'Emergency Stop Button is not in the right position. Please follow the Wiki to install it.'
   00x0500040000010052: 'Safety Key is not inserted. Please follow the Wiki to install it.'
-  00x0500040000020007: 'La temperatura de la cama supera la temperatura de vitrificación del filamento, lo que puede provocar un atasco de la boquilla...'
+  00x0500040000020007: "La temperatura de la cama supera la temperatura de vitrificación del filamento, lo que puede obstruir la boquilla. Mantenga abierta la puerta frontal de la impresora o reduzca la temperatura de la cama."
   00x0500040000020010: 'The RFID-tag on AMS %s Slot %s cannot be identified.'
   00x0500040000020030: 'The BirdsEye Camera is not installed. Please power off printer and then install the camera.'
   00x0500040000020031: 'Before using a Laser/Cutting Module, the pose of the BirdsEye Camera needs to be determined. Please complete the setup to calibrate the camera.'
@@ -586,24 +586,24 @@ es-ES:
   00x0580040000010045: 'The firmware of AMS-HT %s does not match the printer. Please upgrade it on the '
   00x0580050000010010: 'The firmware of AMS-HT %s does not match the printer. Please upgrade it on the '
   00x0580050000010017: 'AMS-HT %s certification failed. Please reconnect the cable or restart the printer.'
-  00x0700010000010001: 'El motor de asistencia de la AMS%s ha patinado, la rueda de extrusión puede estar desgastada o el filamento puede ser demasiado fino.'
-  00x0700010000010003: 'El control de par del motor de asistencia AMS%s está funcionando mal.El sensor de corriente puede estar defectuoso.'
-  00x0700010000010004: 'El control de velocidad del motor de asistencia AMS%s está funcionando mal.El sensor de velocidad puede estar defectuoso.'
+  00x0700010000010001: "El motor de asistencia del AMS %s ha patinado. La rueda de extrusión puede estar desgastada o el filamento puede ser demasiado fino."
+  00x0700010000010003: "El control de par del motor de asistencia del AMS %s no funciona correctamente. El sensor de corriente puede estar averiado."
+  00x0700010000010004: "El control de velocidad del motor de asistencia del AMS %s no funciona correctamente. El sensor de velocidad puede estar averiado."
   00x0700010000010005: 'AMS %s The current sensor of assist motor may be faulty.'
   00x0700010000010011: 'AMS %s The assist motor calibration parameter error. Please pull out the filament from the filament hub and then restart the AMS.'
-  00x0700010000020002: 'El motor de asistencia AMS%s está sobrecargado,El filamento puede estar enredado o atascado.'
+  00x0700010000020002: "El motor de asistencia del AMS %s está sobrecargado. El filamento puede estar enredado o atascado."
   00x0700010000020006: 'AMS %s The assist motor three-phase wires are not connected. The assist motor connector may have poor contact.'
   00x0700010000020007: 'AMS %s The assist motor encoder wires are not connected. The assist motor connector may have poor contact.'
   00x0700010000020008: 'AMS %s The assist motor phase winding has an open circuit. The assist motor may be faulty.'
   00x0700010000020009: 'AMS %s The assist motor has unbalanced tree-phase resistaance. The assist motor may be faulty.'
   00x0700010000020010: 'AMS %s The assist motor resistance is abnormal. The assist motor may be faulty.'
   00x0700010000020011: 'AMS %s The motor assist parameter is lost. Please pull out the filament from the filament hub and then restart the AMS.'
-  00x0700020000010001: 'Error de velocidad y longitud del filamento del AMS%s. La odometría del filamento puede estar defectuosa.'
+  00x0700020000010001: "Error de velocidad y longitud del filamento del AMS %s. La odometría del filamento puede estar defectuosa."
   00x0700020000020002: 'AMS %s The odometer has no signal. The odometer connector may have poor contact.'
   00x0700020000020003: 'AMS %s filament odometer speed signal is abnormal. If you hear unusual noises or the filament fails to unload from the Auxiliary Extruder, please replace the filament odometer.'
-  00x0700100000010001: 'El motor de ranura del AMS%s ha patinado. La rueda de extrusión puede estar funcionando mal o el filamento puede ser demasiado fino.'
-  00x0700100000010003: 'El control de par del motor AMS%s Ranura%s no funciona correctamente, el sensor de corriente puede estar defectuoso'
-  00x0700100000020002: 'El motor AMS%s Ranura%s está sobrecargado, el filamento puede estar enredado o atascado.'
+  00x0700100000010001: "AMS %s, ranura %s: el motor ha patinado. La rueda de extrusión puede funcionar mal o el filamento puede ser demasiado fino."
+  00x0700100000010003: "AMS %s, ranura %s: el control de par del motor no funciona correctamente. El sensor de corriente puede estar averiado."
+  00x0700100000020002: "AMS %s, ranura %s: el motor está sobrecargado. El filamento puede estar enredado o atascado."
   00x0700100000020004: 'AMS %s The brushed motor 1 has no signal, which may be due to poor contact in the motor connector or a motor fault.'
   00x0700200000010081: 'Failed to read the filament information from AMS %s slot %s. The AMS main board may be malfunctioning.'
   00x0700200000010082: 'Failed to read the filament information from AMS %s slot %s. A non-official RFID tag was detected. You can try to use Bambu Lab filament.'
@@ -611,11 +611,11 @@ es-ES:
   00x0700200000010084: 'Failed to read the filament information from AMS %s slot %s. The RFID tag may be damaged or positioned at the edge of the RFID detection device. Please remove 5cm filament and try again.'
   00x0700200000010085: 'Failed to read the filament information from AMS %s slot %s. RFID tag verification failed. You can try to use Bambu Lab filament.'
   00x0700200000010086: 'Failed to read the filament information from AMS %s slot %s. The RFID tag cannot rotate due to a jam during the filament loading or unloading. Please pull out the filament and try again.'
-  00x0700200000020001: 'El filamento AMS%s Ranura%s se ha agotado'
-  00x0700200000020002: 'La ranura de AMS%s Ranura%s está vacía.'
-  00x0700200000020003: 'El filamento de AMS%s Ranura%s puede estar roto en AMS.'
-  00x0700200000020004: 'El filamento de AMS%s Ranura%s puede estar roto en el cabezal.'
-  00x0700200000020005: 'El filamento de AMS%s Ranura%s se ha agotado, y la purga del filamento viejo se ha realizado de forma anormal; por favor, compruebe si el filamento está atascado en el cabezal.'
+  00x0700200000020001: "AMS %s, ranura %s: el filamento se ha agotado. Introduzca un filamento nuevo."
+  00x0700200000020002: "AMS %s, ranura %s: la ranura está vacía; introduzca un filamento nuevo."
+  00x0700200000020003: "AMS %s, ranura %s: el filamento puede haberse roto dentro del AMS."
+  00x0700200000020004: "AMS %s, ranura %s: el filamento puede haberse roto dentro del cabezal."
+  00x0700200000020005: "AMS %s, ranura %s: el filamento se ha agotado y la purga del filamento anterior ha presentado una anomalía; compruebe si el filamento está atascado en el cabezal."
   00x0700200000020006: 'AMS %s has detected a breakage of the PTFE tube during filament loading. Please check whether the PTFE tubes inside and outside the AMS have fallen off or been damaged.'
   00x0700200000020007: 'AMS %s slot %s feed-out Hall sensor is disconnected. The connector may have poor contact.'
   00x0700200000020008: 'AMS %s slot %s feed-in Hall sensor is disconnected, which may be due to poor connector contact.'
@@ -639,8 +639,8 @@ es-ES:
   00x0700200000020025: 'AMS %s slot %s feed resistance is too high. Please reduce the feed resistance, decrease the rotation resistance of the spool, and avoid having the filament tube too long and excessively bent.'
   00x0700200000020026: 'AMS %s slot %s assist motor overloaded. Excessive resistance in the filament tube between the AMS and the filament track switch.'
   00x0700200000020027: 'AMS %s slot %s assist motor overloaded. Excessive resistance in the filament tube between the filament track switch and the filament buffer.'
-  00x0700200000030001: 'El filamento de AMS%s Ranura%s se ha agotado. Por favor, espere mientras se purga el filamento viejo.'
-  00x0700200000030002: 'El filamento de AMS%s Ranura%s se ha agotado y se ha cambiado automáticamente a la ranura con el mismo filamento.'
+  00x0700200000030001: "AMS %s, ranura %s: el filamento se ha agotado. Espere mientras se purga el filamento anterior."
+  00x0700200000030002: "AMS %s, ranura %s: el filamento se ha agotado y se ha cambiado automáticamente a una ranura con el mismo filamento."
   00x0700250000020001: 'AMS %s uses printer power for drying during loading/printing. For better drying performance, please connect a power adapter.'
   00x0700260000020001: 'The induction hotend is heating up, and the drying power of AMS %s will be reduced. Please connect the power adapter or wait until the hotend finishes heating.'
   00x0700300000010001: 'The AMS %s RFID 1 board has an error.'
@@ -649,21 +649,21 @@ es-ES:
   00x0700300000030003: 'RFID cannot be read because of a hardware or structural error.'
   00x0700350000010001: 'The temperature and humidity sensor has an error. The chip may be faulty.'
   00x0700350000010002: 'AMS %s The humidity sensor is disconnected, which may be due to poor connector contact.'
-  00x0700400000020001: 'Se ha perdido la señal del buffer de filamento, el cable o el sensor de posición pueden estar funcionando mal.'
-  00x0700400000020002: 'Error en la señal de posición de la memoria intermedia de filamento, puede que el sensor de posición no funcione correctamente.'
+  00x0700400000020001: "AMS %s: se ha perdido la señal de posición del amortiguador de filamento. El cable o el sensor de posición pueden funcionar mal."
+  00x0700400000020002: "Error en la señal de posición del amortiguador de filamento: el sensor de posición puede funcionar mal."
   00x0700400000020003: 'La comunicación del concentrador AMS es anormal, puede que el cable no esté bien conectado.'
-  00x0700400000020004: 'La señal de la memoria intermedia de filamento es anormal, puede que el muelle esté atascado o que el filamento esté enredado.'
-  00x0700450000020001: 'El sensor del cortador de filamento no funciona correctamente. El sensor puede estar desconectado o dañado.'
+  00x0700400000020004: "La señal del amortiguador de filamento es anormal; el muelle puede estar atascado o el filamento puede estar enredado."
+  00x0700450000020001: "El sensor del cortador de filamento no funciona correctamente; compruebe que el conector esté bien conectado."
   00x0700450000020002: 'La distancia de corte del cortador de filamento es demasiado grande. El motor XY puede perder pasos.'
-  00x0700450000020003: 'El mango del cortador de filamento no se ha soltado.El mango o la cuchilla pueden estar atascados.'
-  00x0700500000020001: 'La comunicación del AMS%s es anormal; compruebe el cable de conexión.'
+  00x0700450000020003: "La palanca del cortador de filamento no se ha liberado. La palanca o la cuchilla pueden estar atascadas, o puede haber un problema en la conexión del sensor de filamento."
+  00x0700500000020001: "La comunicación del AMS %s es anormal; compruebe el cable de conexión."
   00x0700510000030001: 'El AMS está desactivado; cargue el filamento desde el portacarretes.'
   00x0700550000010002: 'The PTFE tube is incorrectly connected between the toolhead and the buffer. Please connect the buffer''s top to the right extruder and the bottom to the left extruder.'
   00x0700550000010003: 'AMS %s was detected offline during the AMS initialization process.'
   00x0700550000010004: 'The binding between AMS %s and the extruder is incorrect. Please run the AMS Setup.'
   00x0700550000020001: 'A new AMS detected. Please set it up to check which extruder the AMS is connected to.'
   00x0700560000030001: 'AMS %s is undergoing dry cooling; please wait for it to cool down before operating.'
-  00x0700600000020001: 'La ranura del AMS%s está sobrecargada. El filamento puede estar enredado o la bobina puede estar atascada.'
+  00x0700600000020001: "AMS %s, ranura %s: la ranura está sobrecargada. El filamento puede estar enredado o el amortiguador de filamento puede estar atascado."
   00x0700700000020001: 'Failed to pull out the AMS %s slot %s filament from the extruder. Possible cause: clogged extruder or broken filament inside the extruder.'
   00x0700700000020002: 'Failed to feed the AMS %s slot %s filament into the Toolhead. Possible cause: filament or spool stuck.'
   00x0700700000020003: 'Failed to extrude the filament. Possible cause: extruder or nozzle clog.'
@@ -725,7 +725,7 @@ es-ES:
   00x07FF200000020001: 'El filamento externo se ha agotado; por favor, cargue un filamento nuevo.'
   00x07FF200000020002: 'Falta filamento externo; por favor, cargue un filamento nuevo.'
   00x07FF200000020003: 'Filament remains were detected in the PTFE tube between the Auxiliary Extruder and the Toolhead. Please refer to the Wiki for removal instructions.'
-  00x07FF200000020004: 'Por favor, saque el filamento del portabobinas del extrusor.'
+  00x07FF200000020004: "Retire el filamento externo del extrusor."
   00x07FF200000020008: 'The Auxiliary Extruder failed to unload the filament, possibly due to slippage caused by worn filament. Please pull out the filament manually, cut off the worn section, and try again.'
   00x07FF200000020009: 'Auxiliary extruder feeding failed, possibly due to a clogged filament tube or worn filament, causing the extruder to slip. Please remove the filament, clear the tube, trim the worn section, and try again.'
   00x07FF200000030007: 'Flushing the remaining filament between the Auxiliary Extruder and the Toolhead. Please wait.'
@@ -734,43 +734,43 @@ es-ES:
   00x07FF700000020003: 'Please check if the filament is coming out of the nozzle. If not, gently push the material and try to extrude again.'
   00x07FF700000020009: 'Failure to feed material from the right extruder to the toolhead may be due to the filament not being gripped by the extruder or a loose PTFE tube between the extruder and the toolhead.'
   00x07FFA00000020001: 'The nozzle cold pull process has timed out. Please click '
-  00x0C00010000010001: 'La cámara Micro Lidar está fuera de línea.'
-  00x0C00010000010003: 'Sincronización Micro Lidar anormal.'
-  00x0C00010000010004: 'Lente Micro Lidar sucia.'
-  00x0C00010000010005: 'Micro Lidar OTP parámetro anormal.'
+  00x0C00010000010001: "La cámara del cabezal está desconectada. Compruebe la conexión del hardware."
+  00x0C00010000010003: "La sincronización entre la cámara del cabezal y el MC es anormal. Reinicie la impresora."
+  00x0C00010000010004: "La lente de la cámara del cabezal parece estar sucia. Limpie la lente."
+  00x0C00010000010005: "Un parámetro de la cámara del cabezal es anormal. Póngase en contacto con el servicio de asistencia."
   00x0C0001000001000A: 'El LED del Micro Lidar puede estar roto.'
   00x0C0001000001000B: 'Failed to calibrate Micro Lidar. Please make sure the calibration chart is clean and not obscured. Then, run machine calibration again.'
   00x0C00010000010009: 'Cámara sucia.'
-  00x0C0001000002000B: 'Fallo al calibrar el Micro Lidar.'
+  00x0C0001000002000B: "No se ha podido calibrar el Micro Lidar. Compruebe que el patrón de calibración esté limpio y despejado. Después, vuelva a calibrar la máquina."
   00x0C0001000001000F: 'The Live View Camera calibration failed. Please restart the devices or update the firmware.'
   00x0C00010000010010: 'The Live View Camera calibration failed. Please check if the heatbed is clear and ensure the camera image is clear and dirt-free. After these steps, please recalibrate.'
   00x0C00010000010011: 'The Live View Camera calibration failed, please recalibrate. Ensure the build plate is empty, and the camera view is clear and properly oriented. Please contact customer support if repeated failures occur.'
   00x0C00010000010012: 'The Live View Camera calibration failed and the calibration result could not be saved. Please try recalibrating. If calibration fails repeatedly, please contact the customer support team.'
   00x0C00010000010013: 'The Live View Camera calibration failed and the Liveview camera serial number cannot be read. Please contact the customer support team.'
   00x0C00010000010018: 'BirdsEye Camera is not certified, and camera-related functions are invalid.'
-  00x0C00010000020002: 'La cámara Micro Lidar funciona mal.'
-  00x0C00010000020006: 'Micro Lidar parámetro extrínseco anormal.'
-  00x0C00010000020007: 'Micro Lidar parámetro láser anormal.'
-  00x0C00010000020008: 'Cámara fuera de línea.'
+  00x0C00010000020002: "La cámara del cabezal no funciona correctamente. Si el problema se repite varias veces durante la impresión, póngase en contacto con el servicio de asistencia."
+  00x0C00010000020006: "Un parámetro de la cámara del cabezal es anormal. Active la calibración del flujo en la próxima impresión."
+  00x0C00010000020007: "Los parámetros del láser Micro Lidar se han desviado. Vuelva a calibrar la impresora."
+  00x0C00010000020008: "No se ha podido obtener una imagen de la cámara de vista en directo. La detección de defectos de espagueti y de acumulaciones en el conducto de residuos no está disponible en este momento."
   00x0C00010000020014: 'Nozzle Camera is malfunctioning. If this issue occurs multiple times during printing, please contact customer support.'
   00x0C00010000020017: 'Nozzle camera lens is dirty, which may affect the AI monitoring functionality. Please clean the surface of the nozzle camera lens as soon as possible.'
   00x0C0001000003000C: 'Nozzle Camera''s temperature is too high, causing the AI detection feature to pause. The feature will automatically resume once the temperature returns to normal.'
-  00x0C00020000010001: 'Láser no encendido.'
-  00x0C00020000010005: 'Se ha detectado un nuevo micro Lidar.'
-  00x0C00020000020002: 'Láser demasiado grueso.'
-  00x0C00020000020003: 'Láser no suficientemente brillante.'
-  00x0C00020000020004: 'La altura de la boquilla parece demasiado baja.'
-  00x0C00020000020006: 'La altura de la boquilla parece demasiado alta.'
+  00x0C00020000010001: "El láser de medición de altura está apagado. Compruebe si hay obstrucciones o si el cable de la cámara del cabezal está suelto."
+  00x0C00020000010005: "Se ha detectado un nuevo Micro Lidar. Calíbrelo en la página Calibración antes de usarlo."
+  00x0C00020000020002: "La línea láser horizontal es demasiado ancha. Compruebe si la cama caliente está sucia."
+  00x0C00020000020003: "El láser horizontal no tiene suficiente brillo en la posición de origen. Si este mensaje aparece repetidamente, limpie o sustituya la cama caliente."
+  00x0C00020000020004: "La boquilla parece estar demasiado baja. Compruebe si está desgastada o inclinada. Vuelva a calibrar el Lidar si se ha sustituido la boquilla."
+  00x0C00020000020006: "La boquilla parece estar demasiado alta. Compruebe si tiene restos de filamento adheridos."
   00x0C00020000020007: 'The vertical laser is not lit. Please check if it''s covered or hardware connection has a problem.'
   00x0C00020000020008: 'The vertical laser line is too wide. Please check if the heatbed is dirty.'
   00x0C00020000020009: 'The vertical laser is not bright enough at homing position. Please clean or replace the heatbed if this message appears repeatedly.'
-  00x0C00030000010009: 'Módulo de inspección de primera capa reiniciado.'
+  00x0C00030000010009: "El módulo de inspección de la primera capa se ha reiniciado de forma anormal. El resultado de la inspección puede ser inexacto."
   00x0C0003000001000A: 'Your printer is in factory mode. Please contact Technical Support.'
-  00x0C00030000020001: 'Fallo en la medición de la exposición del filamento.'
+  00x0C00030000020001: "La medición de la exposición del filamento ha fallado porque la reflexión del láser en este material es demasiado débil. La inspección de la primera capa puede ser inexacta."
   00x0C00030000020002: 'Inspección de la primera capa finalizada debido a datos Lidar anormales.'
   00x0C00030000020004: 'Inspección de la primera capa no compatible con el trabajo de impresión actual.'
-  00x0C00030000020005: 'Tiempo de espera de la inspección de la primera capa.'
-  00x0C0003000002000C: 'No se detecta marcador de bandeja de impresión.'
+  00x0C00030000020005: "La inspección de la primera capa ha superado el tiempo límite de forma anormal y los resultados actuales pueden ser inexactos."
+  00x0C0003000002000C: "No se ha detectado la marca de posicionamiento de la placa de impresión. Compruebe que la placa esté bien alineada."
   00x0C0003000002000E: 'Your nozzle seems to be covered with jammed or clogged material.'
   00x0C0003000002000F: 'Parts skipped before first layer inspection; the inspection is not supported for the current print.'
   00x0C00030000020010: 'Foreign objects detected on heatbed; Please check and clean the heatbed.'
@@ -785,10 +785,10 @@ es-ES:
   00x0C00030000020019: 'The Vision Encoder Plate is either not placed or incorrectly placed. Please ensure it is correctly positioned on the heatbed.'
   00x0C0003000002001C: 'Your nozzle seems to be covered with jammed or clogged material.'
   00x0C0003000002001D: 'Foreign object detection is not working, and images cannot be obtained. Please check the live camera connection.'
-  00x0C00030000030006: 'Filamentos purgados apilados.'
-  00x0C00030000030007: 'Posibles defectos de primera capa.'
-  00x0C00030000030008: 'Posibles defectos de espagueti.'
-  00x0C0003000003000B: 'Inspeccionando primera capa.'
+  00x0C00030000030006: "Puede haberse acumulado filamento purgado en el conducto de residuos. Compruebe y limpie el conducto."
+  00x0C00030000030007: "Se han detectado posibles defectos en la primera capa. Compruebe su calidad y decida si debe detener la impresión."
+  00x0C00030000030008: "Se han detectado posibles defectos de espagueti. Compruebe la calidad de la impresión y decida si debe detenerla."
+  00x0C0003000003000B: "Inspeccionando la primera capa: espere un momento."
   00x0C0003000003000D: 'Detected that the extruder may not be extruding normally. Please check and decide if printing should be stopped.'
   00x0C00030000030010: 'Your printer seems to be printing without extruding.'
   00x0C0003000003001A: 'Foreign object detection did not work, possibly due to manual interruption (e.g., tapping stop or opening the door in laser mode). You can ignore this if that''s the case. Otherwise, try restarting the printer or updating the firmware to restore the function.'
@@ -821,15 +821,15 @@ es-ES:
   00x0C00040000030028: 'The Cutting Module offset calibration failed, which may result in inaccurate cuts. Please ensure the 80g white printer paper(letter paper thickness) is properly positioned and check whether the cutting blade tip is worn.'
   00x1200100000010001: 'The AMS %s slot %s motor has slipped. The extrusion wheel may be malfunctioning, or the filament may be too thin.'
   00x1200100000010003: 'The AMS %s slot %s motor torque control is malfunctioning. The current sensor may be faulty.'
-  00x1200100000020002: 'El motor del AMS%s Ranura%s está sobrecargado. El filamento puede estar enredado o atascado.'
-  00x1200200000020001: 'El filamento de AMS%s Ranura%s se ha agotado.'
+  00x1200100000020002: "AMS %s, ranura %s: el motor está sobrecargado. El filamento puede estar enredado o atascado."
+  00x1200200000020001: "AMS %s, ranura %s: el filamento se ha agotado; introduzca un filamento nuevo."
   00x1200200000020002: 'AMS %s slot %s is empty; please insert a new filament.'
   00x1200200000020003: 'AMS %s slot %s filament may be broken in the PTFE tube.'
   00x1200200000020004: 'AMS %s slot %s filament may be broken in the tool head.'
   00x1200200000020005: 'AMS %s slot %s filament has run out, and purging the old filament went abnormally; please check to see if filament is stuck in the toolhead.'
-  00x1200200000020006: 'Fallo al extruir filamento AMS%s Ranura%s, el extrusor puede estar obstruido, o el filamento puede ser demasiado fino, causando el deslizamiento en el extrusor.'
+  00x1200200000020006: "AMS %s, ranura %s: no se ha podido extruir el filamento; el extrusor puede estar obstruido o el filamento puede ser demasiado fino, lo que hace que el extrusor patine."
   00x1200200000030001: 'AMS %s slot %s filament has run out. Purging the old filament; please wait.'
-  00x1200200000030002: 'AMS%s Ranura%s filament has run out and automatically switched to the Ranura with the same filament.'
+  00x1200200000030002: "AMS %s, ranura %s: el filamento se ha agotado y se ha cambiado automáticamente a una ranura con el mismo filamento."
 #NOTIFY END
 
 #CONTROL
@@ -842,7 +842,7 @@ es-ES:
   00x1200500000020001: 'AMS %s communication is abnormal; please check the connection cable.'
   00x1200510000030001: 'AMS is disabled; please load filament from spool holder.'
   00x1200700000010001: 'AMS %s Filament speed and length error: The slot %s filament odometry may be faulty.'
-  00x1200800000020001: 'El filamento de AMS%s Ranura%s puede estar enredado o atascado.'
+  00x1200800000020001: "AMS %s, ranura %s: el filamento puede estar enredado o atascado."
   00x12FF200000020001: 'Filament at the spool holder has run out; please insert a new filament.'
   00x12FF200000020002: 'Filament on the spool holder is empty; please insert a new filament.'
   00x12FF200000020004: 'Please pull the filament on the spool holder out from the extruder.'
@@ -1160,7 +1160,7 @@ es-ES:
   tip_group_printer_disconnected: 'La impresora %d:%s ha sido desconectada.'
   tip_group_printer_connecting: 'La impresora %d:%s se está conectando.'
   tip_group_printer_printing: 'La impresora %d:%s está imprimiendo.'
-  tip_group_printer_temp_too_high: 'La impresora %d：%s %d ℃.'
+  tip_group_printer_temp_too_high: "Impresora %d: %s, temperatura del hotend: %d ℃."
   tip_group_printer_file_config: '¿Desea imprimir el archivo %s? Por favor, seleccione la función de impresión que desea habilitar.'
   tip_group_power_off: '¿Desea apagar las impresoras de este grupo?'
   tip_group_reset_power_usage: '¿Desea borrar el uso de energía de las impresoras PWR vinculadas dentro del grupo?'
@@ -1176,8 +1176,7 @@ es-ES:
   tip_enter_group_name: 'Por favor, introduzca un nombre de grupo:'
   tip_move_confirm: 'La impresora/grupo de impresoras está imprimiendo actualmente y no se puede mover.'
   tip_always_sleep: 'Esta operación dañará la pantalla. ¿Desea continuar?'
-  tip_bind_power: |
-    Por favor, mantenga pulsado el botón Panda PWR hasta que la luz azul empiece a parpadear, después coloque el Panda Touch contra la carcasa del Panda PWR para conectarlo.
+  tip_bind_power: "Mantenga pulsado el botón del Panda PWR hasta que la luz azul empiece a parpadear,\ndespués coloque el Panda Touch contra la carcasa del Panda PWR para conectarlo.\n"
   tip_remove_keep_one: 'Por favor, mantenga al menos una impresora.'
   tip_remove_printer_with_power: 'Esta impresora está vinculada al Panda PWR. ¿Desea seguir borrándola?'
   tip_about_power: |
@@ -1199,6 +1198,8 @@ es-ES:
   t_printer: 'Impresora-Principal:'
   t_power_wifi: 'Wifi SSID:'
   t_power_usb_follow: 'USB 1 Seguir luz de impresora:'
+  t_power_usbc_follow: "Type-C 1 sigue la luz de la impresora:"
+  t_off_when_fire: "Apagado en caso de incendio:"
   t_usb_config_off: 'Apagado'
   t_usb_config_on: 'Encendido'
   t_must_high: 'El valor de entrada debe ser mayor que %ld'
@@ -1215,6 +1216,9 @@ es-ES:
   t_power_off_all: '¿Desea cerrar las IMPRESORAS vinculadas a PWR en el grupo?'
   t_pwr_has_been_bind: 'Este PWR ha sido vinculado por la Impresora %s ,Por favor, desvincúlelo antes de continuar.'
   tip_pwr_max: 'Panda Touch soporta actualmente la conexión de hasta %d PWR Panda.'
+  tip_pwr_auth_required: "No se ha podido verificar el PWR. Si se ha restablecido o emparejado de nuevo, vuelva a vincularlo aquí."
+  tip_pwr_connect_failed: "Error de conexión. Compruebe el estado del dispositivo y la red e inténtelo de nuevo."
+  tip_pwr_command_failed: "No se ha podido aplicar el ajuste. Compruebe el estado del dispositivo y la red e inténtelo de nuevo."
   t_power_off_after_printing: 'Apagado automático'
   tip_change_reboot: 'Para una mejor experiencia de velocidad, se requiere un reinicio para que tenga efecto. ¿Continuar?'
   t_multi_print_heat_delay: 'Retraso térmico para la impresión múltiple'
@@ -1231,6 +1235,7 @@ es-ES:
   tip_error_code: 'Contraseña no existe o ha caducado; solicite un nuevo código de verificación.'
   tip_error_send_code: 'Enviar Contraseña falló por favor revise el internet.'
   tip_loading_thumbnail: 'La comunicación con la impresora está ocupada en este momento. Por favor, espere un segundo.'
+  tip_current_print_not_skippable: "No se pueden omitir objetos en el trabajo de impresión actual."
   t_sd_enhanced_load_thumbnails: 'Enhanced thumbnail display'
   tip_enhanced_load_effect: 'start printing from USB stick or click sd-card panel will cause a long delay and it will takes effect after reboot, continue?'
   tip_not_higher: 'Not higher than %d.'
@@ -1255,3 +1260,19 @@ es-ES:
    Alternately, you can roll back to an earlier firmware version using the bambu handy app.
   tip_firmware_incompatible_reduced: 'Modo de solo lectura. Cambie a LAN-only developer mode o vuelva a una version anterior del firmware para obtener control completo.'
 # AUTO-FILLED MISSING KEYS END
+  print_plate_select: "Seleccionar una placa"
+  print_plate_item: "Placa %u"
+  print_plate_read_error: "No se han podido determinar las placas imprimibles de este archivo, por lo que no se puede continuar con la impresión."
+  print_plate_source_changed: "El origen del archivo ha cambiado. Vuelva a abrir el archivo."
+  print_plate_too_many: "Este archivo contiene más placas imprimibles de las que admite Panda Touch."
+  print_plate_memory_error: "No hay suficiente memoria para abrir el selector de placas."
+  print_plate_group_unsupported: "Cambie al control de una sola impresora para imprimir un archivo con varias placas desde el almacenamiento de la impresora."
+  tip_printer_save_failed: "No se han guardado los ajustes de la impresora. Compruebe los valores introducidos y la vinculación del dispositivo. Si el PWR está ocupado, inténtelo de nuevo en unos instantes."
+  tip_pwr_unbind_failed: "No se ha podido eliminar la vinculación. Se ha conservado. Inténtelo de nuevo en unos instantes."
+  ftps_cache_title: "Caché de miniaturas USB"
+  ftps_cache_enable: "¿Guardar en caché las vistas previas y los datos de los archivos de impresión en una memoria USB? Confirme para guardar el ajuste y reiniciar."
+  ftps_cache_disable: "¿Desactivar la caché USB de las vistas previas y los datos de los archivos de impresión? Confirme para guardar el ajuste y reiniciar."
+  ftps_cache_insert: "Inserte primero una memoria USB."
+  ftps_cache_read_only: "Utilice una memoria USB que permita la escritura."
+  ftps_cache_failed: "Error al guardar en caché. Compruebe la memoria USB."
+  ftps_cache_checking: "Comprobando la memoria USB…"
