@@ -199,18 +199,18 @@ ja-JP:
   00x0300020000010002: 'ノズル温度が異常です。ヒーターがオープンサーキットになっている可能性があります。'
   00x0300020000010003: 'ノズル温度が異常です。ヒーターが過熱しています。'
   00x0300020000010004: 'The right nozzle temperature control is abnormal.  The hotend might have structural damage.'
-  00x0300020000010006: 'ノズル温度が異常です。センサーが短絡している可能性があります。'
+  00x0300020000010006: "ノズル温度が異常です。センサーが短絡している可能性があります。コネクターが正しく差し込まれているか確認してください。"
   00x0300020000010007: 'ノズル温度が異常です。センサーがオープンサーキットになっている可能性があります。'
   00x0300020000010008: 'The right extruder nozzle temperature is abnormal and cannot reach the set value. This may be caused by an improperly installed nozzle silicone sock.'
   00x0300020000010009: 'Nozzle temperature control is abnormal. The hot end may not be installed. To heat the heating assembly without the hotend, enable Maintenance Mode in the settings.'
   00x030002000001000B: 'The right extruder nozzle temperature control is abnormal, possibly due to the hotend not being properly installed or a malfunction of the wireless temperature measurement board.'
-  00x0300030000010001: 'ホットエンドファンの速度が低すぎるか停止しています。'
-  00x0300030000020002: 'ホットエンドファンの速度が遅いです。'
-  00x0300040000020001: 'パート冷却ファンの速度が低すぎるか停止しています。'
+  00x0300030000010001: "ホットエンド冷却ファンの速度が低すぎるか停止しています。ファンが引っかかっているか、コネクターが正しく差し込まれていない可能性があります。"
+  00x0300030000020002: "ホットエンド冷却ファンの速度が遅いです。動きが妨げられている可能性があります。異物がないか確認し、必要に応じて清掃してください。"
+  00x0300040000020001: "パート冷却ファンの速度が低すぎるか停止しています。ファンが引っかかっているか、コネクターが正しく差し込まれていない可能性があります。"
   00x0300050000010001: 'The motor driver is overheating. Its radiator may be loose, or its cooling fan may be damaged.'
-  00x0300060000010001: 'モーターにオープン回路があります。'
-  00x0300060000010002: 'モーターが短絡しています。'
-  00x0300060000010003: 'モーターの抵抗が異常です。'
+  00x0300060000010001: "モーター%sの回路が断線しています。接続が緩んでいるか、モーターが故障している可能性があります。"
+  00x0300060000010002: "モーター%sが短絡しています。モーターが故障している可能性があります。"
+  00x0300060000010003: "モーター%sの抵抗が異常です。モーターが故障している可能性があります。"
   00x0300090000010001: 'The extruder servo motor has an open circuit. The connection may be loose, or the motor may have failed.'
   00x0300090000010002: 'The extruder servo motor has a short-circuit. It may have failed.'
   00x0300090000010003: 'The resistance of the extruder servo motor is abnormal; the motor may have failed.'
@@ -220,11 +220,11 @@ ja-JP:
   00x0300090000020004: 'The extrusion resistance is abnormal. The extruder may be clogged or there may be filament stuck in the toolhead, or the externally mounted filament may be tangled.'
   00x0300090000020005: 'The extruder is extruding abnormally. It may be clogged, or the filament may be too thin, causing the extruder to slip, or the externally mounted filament may be tangled.'
   00x0300090000030007: 'Filament extrusion anomaly detected. Automatically retrying recovery, please wait.'
-  00x03000A0000010001: 'ヒートベッドの感度が高すぎます。'
-  00x03000A0000010002: 'ヒートベッドの感度が低いです。'
-  00x03000A0000010003: 'ヒートベッドの感度が低すぎます。'
-  00x03000A0000010004: 'ヒートベッドに何かが接触している可能性があります。'
-  00x03000A0000010005: 'ヒートベッドに何かが接触している可能性があります。'
+  00x03000A0000010001: "ヒートベッドの力センサー%sの感度が高すぎます。ひずみアームとヒートベッド支持部の間に挟まっているか、調整ネジが締まりすぎている可能性があります。"
+  00x03000A0000010002: "ヒートベッドの力センサー%sの信号が弱いです。力センサーが故障しているか、電気的な接続が不良の可能性があります。"
+  00x03000A0000010003: "ヒートベッドの力センサー%sの信号が弱すぎます。センサーへの電気的な接続が切れている可能性があります。"
+  00x03000A0000010004: "力センサー%sで外部からの干渉が検出されました。ヒートベッドのプレートがヒートベッドの外にある物に接触している可能性があります。"
+  00x03000A0000010005: "力センサー%sで予期しない継続的な力が検出されました。ヒートベッドが引っかかっているか、アナログフロントエンドが故障している可能性があります。"
   00x03000D0000010003: 'ビルドプレートが正しく配置されていません。調整してください。'
   00x03000D0000010004: 'ビルドプレートが正しく配置されていません。調整してください。'
   00x03000D0000010005: 'ビルドプレートが正しく配置されていません。調整してください。'
@@ -234,22 +234,22 @@ ja-JP:
   00x03000D0000010009: 'ビルドプレートが正しく配置されていません。調整してください。'
   00x03000D000001000A: 'ビルドプレートが正しく配置されていません。調整してください。'
   00x03000D0000020001: 'ヒートベッドのホームポジションが異常です。'
-  00x03000D000001000B: '上方向に動くときにZ軸モーターが詰まったようです。'
+  00x03000D000001000B: "Z軸モーターが動作中に詰まっているようです。ZスライダーやZタイミングベルトプーリーに異物がないか確認してください。"
   00x03000D0000020003: 'The build plate may not be properly placed. If this message appears repeatedly, please check the Wiki for more explanations.'
-  00x03000F0000010001: '共振補正のデータを利用できません'
-  00x0300100000020001: 'タイミングベルトが緩んでいる可能性があります。'
-  00x0300100000020002: '機械的共振モードは、最後の較正と大きく異なります。機械較正を再実行してください。'
+  00x03000F0000010001: "加速度センサーのデータに異常が検出されました。プリンターを再起動してみてください。"
+  00x0300100000020001: "%s軸の共振周波数が低いです。タイミングベルトが緩んでいる可能性があります。"
+  00x0300100000020002: "X軸の共振周波数が前回のキャリブレーションから大きく変化しています。印刷終了後にX軸のリニアレールを清掃し、キャリブレーションを実行してください。"
   00x0300110000020002: 'The resonance frequency of the Y-axis differs greatly from the last calibration. Please clean the Y-axis liner rod and conduct a calibration after printing.'
   00x0300120000020001: 'ツールヘッドの前カバーが外れました。'
   00x0300130000010001: 'モーター-%sの電流センサーが異常です。これはハードウェアのサンプリング回路の故障による可能性があります。'
   00x0300160000010001: 'The extruder servo motor''s current sensor is abnormal. A failure of the hardware sampling circuit may cause this.'
   00x0300170000010001: 'The hotend cooling fan speed is too slow or stopped. It may be stuck or the connector may not be plugged in properly.'
   00x0300170000020002: 'The hotend cooling fan speed is slow. It may be stuck and need cleaning.'
-  00x0300180000010001: '押出力センサーの値が低いです。ノズルが取り付けられていないようです。'
-  00x0300180000010002: '押出力センサーの感度が低いです。ホットエンドが正しく取り付けられていない可能性があります。'
+  00x0300180000010001: "押出力センサーの周波数が低すぎます。ノズルが取り付けられていないか、ノズルのヒートシンクがセンサーから離れすぎている可能性があります。"
+  00x0300180000010002: "押出力センサーの感度が低いです。ノズルが正しく取り付けられていない可能性があります。"
   00x0300180000010003: '押出力センサーが利用できません。MCとTHの間の接続が切れているか、センサーが故障している可能性があります。'
-  00x0300180000010004: '押出力センサーのデータが異常です。センサーが故障している可能性があります。'
-  00x0300180000010005: 'Z軸モーターが動作中に詰まっているようです。ZスライダーやZタイミングベルトホイールに異物がないか確認してください。'
+  00x0300180000010004: "押出力センサーの信号が異常です。センサーが損傷しているか、MCとTH間の通信に異常がある可能性があります。"
+  00x0300180000010005: "Z軸モーターの回転が妨げられています。ZスライダーやZタイミングプーリーに異物が挟まっていないか確認してください。また、周囲の構造物との衝突を避けるため、ビルドプレートが正しく配置されているか確認してください。"
   00x0300180000010006: 'The heatbed leveling data is abnormal. Please check whether there are any foreign objects on the heatbed and Z slider. If so, please remove them and try again.'
   00x0300180000010007: 'The frequency of the extrusion force sensor is too high. The sensor may be damaged, or the nozzle heat sink may be too close to the sensor.'
   00x0300180000010008: 'The nozzle touches the heatbed abnormally. Please check whether there is filament residue on the nozzle or foreign matter where the nozzle touches the bed.'
@@ -260,8 +260,8 @@ ja-JP:
   00x0300180000030009: 'Performing initial High-temperature Bed Leveling.'
   00x0300190000010001: 'Y軸の渦電流センサーが利用できません。ケーブルが切れているかもしれません。'
   00x0300190000020002: 'Y軸の渦電流センサーの感度が低すぎます。'
-  00x03001A0000020001: 'ノズルがフィラメントに絡まっているか、ビルドプレートが正しく配置されていません。'
-  00x03001A0000020002: '押出力センサーがノズルの詰まりを検出しました。'
+  00x03001A0000020001: "ノズルがフィラメントで覆われているか、ビルドプレートが傾いています。"
+  00x03001A0000020002: "ノズルにフィラメントが詰まっています。"
   00x03001A0000020003: 'The nozzle clumping sensor is malfunctioning; Please refer to the Wiki for troubleshooting.'
   00x03001A0000030004: 'Nozzle clumping detection timed out. The check has been skipped.'
   00x03001B0000010001: 'The signal of the heatbed acceleration sensor is weak. The sensor may have fallen off or been damaged.'
@@ -469,22 +469,22 @@ ja-JP:
   00x0300E30000010001: 'The MOS tubes of the Hotend Holder motor drive board are short-circuited. If restarting the printer does not resolve the problem, please contact customer support.'
   00x0300E30000010002: 'MC communication with hotend holder motor driver failed. Please check if the connection cable is properly plugged in.'
   00x050001000001000A: 'The BirdsEye Camera is malfunctioning. Please try restarting the device. If the issue persists after multiple restarts, check the camera connection status or contact customer support.'
-  00x0500010000020001: 'メディアパイプラインが故障しています。'
-  00x0500010000020002: 'USBカメラが接続されていません。'
+  00x0500010000020001: "メディアパイプラインに異常があります。プリンターを再起動してください。何度試しても改善しない場合は、カスタマーサポートにお問い合わせください。"
+  00x0500010000020002: "ライブビューカメラが接続されていません。ハードウェアとケーブルの接続を確認してください。"
   00x0500010000020003: 'USBカメラが故障しています。'
-  00x0500010000030004: 'SDカードに空き容量がありません。'
-  00x0500010000030005: 'SDカードにエラーがあります。'
-  00x0500010000030006: '未フォーマットのSDカード。'
+  00x0500010000030004: "USBメモリーの空き容量が不足しています。空き容量を確保してください。"
+  00x0500010000030005: "USBドライブが読み取り専用モードになっています。動画録画とタイムラプス録画を実行できません。対処方法はWikiを参照してください。"
+  00x0500010000030006: "USBドライブがフォーマットされていないか、書き込めません。USBドライブをフォーマットしてください。"
   00x0500010000030007: 'Unable to record time-lapse photography without USB flash drive inserted.'
   00x0500020000020001: 'インターネットに接続できません。ネットワーク接続を確認してください。'
-  00x0500020000020002: 'デバイスへのログインに失敗しました。'
+  00x0500020000020002: "デバイスへのログインに失敗しました。アカウント情報を確認してください。"
   00x0500020000020003: 'Failed to connect to the internet; please check the network connection.'
-  00x0500020000020004: '無許可のユーザーです。'
+  00x0500020000020004: "無許可のユーザーです。アカウント情報を確認してください。"
   00x0500020000020005: 'インターネットに接続できません。ネットワーク接続を確認してください。'
-  00x0500020000020006: 'ライブビューサービスが故障しています。'
+  00x0500020000020006: "ストリーミング機能にエラーがあります。ネットワークを確認して、もう一度お試しください。問題が解決しない場合は、プリンターを再起動または更新してください。"
   00x0500020000020007: 'Liveview service login failed; please check your network connection.'
   00x0500020000020008: 'Time synchronization failed'
-  00x0500030000010001: 'MCモジュールが故障しています。デバイスを再起動してください。'
+  00x0500030000010001: "MCモジュールに異常があります。デバイスを再起動するか、デバイスのケーブル接続を確認してください。"
   00x0500030000010002: 'ツールヘッドが故障しています。デバイスを再起動してください。'
   00x0500030000010003: 'AMSモジュールが故障しています。デバイスを再起動してください。'
   00x0500030000010004: 'The Filament Buffer module is malfunctioning. Please restart the device.'
@@ -494,7 +494,7 @@ ja-JP:
   00x0500030000010008: 'A system hang occurred. Please restart the device.'
   00x0500030000010009: 'A system hang occurred. It has been recovered by automatic restart.'
   00x050003000001000A: 'システム状態が異常です。工場出荷時の設定を復元してください。'
-  00x050003000001000B: '画面が故障しています。'
+  00x050003000001000B: "画面に異常があります。デバイスを再起動してください。"
   00x050003000001000C: 'The MC motor controller module is malfunctioning. Please power off, check the connection, and restart the device.'
   00x050003000001000D: 'The induction hotend rack is malfunctioning. Please power off, check the connection, and restart the device.'
   00x050003000001000E: 'Some external modules are incompatible with the printer''s firmware version, which may affect normal operation. Please go to the '
@@ -521,7 +521,7 @@ ja-JP:
   00x050004000001004F: 'Unknown module detected, please try updating the firmware to the latest version.'
   00x0500040000010051: 'Emergency Stop Button is not in the right position. Please follow the Wiki to install it.'
   00x0500040000010052: 'Safety Key is not inserted. Please follow the Wiki to install it.'
-  00x0500040000020007: 'ベッド温度がフィラメントのガラス転移温度を超えており、ノズルの詰まりを引き起こす可能性があります。'
+  00x0500040000020007: "ベッド温度がフィラメントのガラス転移温度を超えており、ノズルの詰まりを引き起こす可能性があります。プリンターの前面ドアを開けたままにするか、ベッド温度を下げてください。"
   00x0500040000020010: 'The RFID-tag on AMS %s Slot %s cannot be identified.'
   00x0500040000020030: 'The BirdsEye Camera is not installed. Please power off printer and then install the camera.'
   00x0500040000020031: 'Before using a Laser/Cutting Module, the pose of the BirdsEye Camera needs to be determined. Please complete the setup to calibrate the camera.'
@@ -583,24 +583,24 @@ ja-JP:
   00x0580040000010045: 'The firmware of AMS-HT %s does not match the printer. Please upgrade it on the '
   00x0580050000010010: 'The firmware of AMS-HT %s does not match the printer. Please upgrade it on the '
   00x0580050000010017: 'AMS-HT %s certification failed. Please reconnect the cable or restart the printer.'
-  00x0700010000010001: 'AMS%sアシストモーターが滑っています。押出ホイールが摩耗しているか、フィラメントが薄すぎる可能性があります。'
-  00x0700010000010003: 'AMS%sアシストモーターのトルク制御が故障しています。電流センサーが故障している可能性があります。'
-  00x0700010000010004: 'AMS%sアシストモーターの速度制御が故障しています。速度センサーが故障している可能性があります。'
+  00x0700010000010001: "AMS %sのアシストモーターが滑っています。押出ホイールが摩耗しているか、フィラメントが細すぎる可能性があります。"
+  00x0700010000010003: "AMS %sのアシストモーターのトルク制御が故障しています。電流センサーが故障している可能性があります。"
+  00x0700010000010004: "AMS %sのアシストモーターの速度制御が故障しています。速度センサーが故障している可能性があります。"
   00x0700010000010005: 'AMS %s The current sensor of assist motor may be faulty.'
   00x0700010000010011: 'AMS %s The assist motor calibration parameter error. Please pull out the filament from the filament hub and then restart the AMS.'
-  00x0700010000020002: 'AMS%sアシストモーターが過負荷です。フィラメントが絡まっているか、詰まっている可能性があります。'
+  00x0700010000020002: "AMS %sのアシストモーターが過負荷です。フィラメントが絡まっているか、詰まっている可能性があります。"
   00x0700010000020006: 'AMS %s The assist motor three-phase wires are not connected. The assist motor connector may have poor contact.'
   00x0700010000020007: 'AMS %s The assist motor encoder wires are not connected. The assist motor connector may have poor contact.'
   00x0700010000020008: 'AMS %s The assist motor phase winding has an open circuit. The assist motor may be faulty.'
   00x0700010000020009: 'AMS %s The assist motor has unbalanced tree-phase resistaance. The assist motor may be faulty.'
   00x0700010000020010: 'AMS %s The assist motor resistance is abnormal. The assist motor may be faulty.'
   00x0700010000020011: 'AMS %s The motor assist parameter is lost. Please pull out the filament from the filament hub and then restart the AMS.'
-  00x0700020000010001: 'AMS%sフィラメントの速度と長さに誤差があります。オドメトリが故障している可能性があります。'
+  00x0700020000010001: "AMS %sのフィラメントの速度と長さにエラーがあります。フィラメントの送り量計測に異常がある可能性があります。"
   00x0700020000020002: 'AMS %s The odometer has no signal. The odometer connector may have poor contact.'
   00x0700020000020003: 'AMS %s filament odometer speed signal is abnormal. If you hear unusual noises or the filament fails to unload from the Auxiliary Extruder, please replace the filament odometer.'
-  00x0700100000010001: 'AMS%sスロット%sモーターが滑っています。押出ホイールが故障しているか、フィラメントが薄すぎる可能性があります。'
-  00x0700100000010003: 'AMS%sスロット%sモーターのトルク制御が故障しています。電流センサーが故障している可能性があります。'
-  00x0700100000020002: 'AMS%sスロット%sモーターが過負荷です。フィラメントが絡まっているか、詰まっている可能性があります。'
+  00x0700100000010001: "AMS %sのスロット%sのモーターが滑っています。押出ホイールに異常があるか、フィラメントが細すぎる可能性があります。"
+  00x0700100000010003: "AMS %sのスロット%sのモーターのトルク制御が故障しています。電流センサーが故障している可能性があります。"
+  00x0700100000020002: "AMS %sのスロット%sのモーターが過負荷です。フィラメントが絡まっているか、詰まっている可能性があります。"
   00x0700100000020004: 'AMS %s The brushed motor 1 has no signal, which may be due to poor contact in the motor connector or a motor fault.'
   00x0700200000010081: 'Failed to read the filament information from AMS %s slot %s. The AMS main board may be malfunctioning.'
   00x0700200000010082: 'Failed to read the filament information from AMS %s slot %s. A non-official RFID tag was detected. You can try to use Bambu Lab filament.'
@@ -608,11 +608,11 @@ ja-JP:
   00x0700200000010084: 'Failed to read the filament information from AMS %s slot %s. The RFID tag may be damaged or positioned at the edge of the RFID detection device. Please remove 5cm filament and try again.'
   00x0700200000010085: 'Failed to read the filament information from AMS %s slot %s. RFID tag verification failed. You can try to use Bambu Lab filament.'
   00x0700200000010086: 'Failed to read the filament information from AMS %s slot %s. The RFID tag cannot rotate due to a jam during the filament loading or unloading. Please pull out the filament and try again.'
-  00x0700200000020001: 'AMS%sスロット%sのフィラメントがなくなりました。'
-  00x0700200000020002: 'AMS%sスロット%sが空です。'
-  00x0700200000020003: 'AMS%sスロット%sのフィラメントがAMS内で切れている可能性があります。'
-  00x0700200000020004: 'AMS%sスロット%sのフィラメントがツールヘッド内で切れている可能性があります。'
-  00x0700200000020005: 'AMS%sスロット%sのフィラメントがなくなり、古いフィラメントのパージが異常でした。フィラメントがツールヘッド内で詰まっていないか確認してください。'
+  00x0700200000020001: "AMS %sのスロット%sのフィラメントがなくなりました。新しいフィラメントを挿入してください。"
+  00x0700200000020002: "AMS %sのスロット%sが空です。新しいフィラメントを挿入してください。"
+  00x0700200000020003: "AMS %sのスロット%sのフィラメントがAMS内で切れている可能性があります。"
+  00x0700200000020004: "AMS %sのスロット%sのフィラメントがツールヘッド内で切れている可能性があります。"
+  00x0700200000020005: "AMS %sのスロット%sのフィラメントがなくなり、古いフィラメントのパージ中に異常が発生しました。フィラメントがツールヘッド内で詰まっていないか確認してください。"
   00x0700200000020006: 'AMS %s has detected a breakage of the PTFE tube during filament loading. Please check whether the PTFE tubes inside and outside the AMS have fallen off or been damaged.'
   00x0700200000020007: 'AMS %s slot %s feed-out Hall sensor is disconnected. The connector may have poor contact.'
   00x0700200000020008: 'AMS %s slot %s feed-in Hall sensor is disconnected, which may be due to poor connector contact.'
@@ -636,8 +636,8 @@ ja-JP:
   00x0700200000020025: 'AMS %s slot %s feed resistance is too high. Please reduce the feed resistance, decrease the rotation resistance of the spool, and avoid having the filament tube too long and excessively bent.'
   00x0700200000020026: 'AMS %s slot %s assist motor overloaded. Excessive resistance in the filament tube between the AMS and the filament track switch.'
   00x0700200000020027: 'AMS %s slot %s assist motor overloaded. Excessive resistance in the filament tube between the filament track switch and the filament buffer.'
-  00x0700200000030001: 'AMS%sスロット%sのフィラメントがなくなりました。古いフィラメントがパージされるのをお待ちください。'
-  00x0700200000030002: 'AMS%sスロット%sのフィラメントがなくなり、同じフィラメントがあるスロットに自動的に切り替わりました。'
+  00x0700200000030001: "AMS %sのスロット%sのフィラメントがなくなりました。古いフィラメントがパージされるのをお待ちください。"
+  00x0700200000030002: "AMS %sのスロット%sのフィラメントがなくなり、同じフィラメントがあるスロットに自動的に切り替わりました。"
   00x0700250000020001: 'AMS %s uses printer power for drying during loading/printing. For better drying performance, please connect a power adapter.'
   00x0700260000020001: 'The induction hotend is heating up, and the drying power of AMS %s will be reduced. Please connect the power adapter or wait until the hotend finishes heating.'
   00x0700300000010001: 'The AMS %s RFID 1 board has an error.'
@@ -646,21 +646,21 @@ ja-JP:
   00x0700300000030003: 'RFID cannot be read because of a hardware or structural error.'
   00x0700350000010001: 'The temperature and humidity sensor has an error. The chip may be faulty.'
   00x0700350000010002: 'AMS %s The humidity sensor is disconnected, which may be due to poor connector contact.'
-  00x0700400000020001: 'フィラメントバッファ信号が失われました。ケーブルまたはポジションセンサーが故障している可能性があります。'
+  00x0700400000020001: "AMS %sのフィラメントバッファ位置信号が失われました。ケーブルまたは位置センサーに異常がある可能性があります。"
   00x0700400000020002: 'フィラメントバッファ位置信号エラー。ポジションセンサーが故障している可能性があります。'
   00x0700400000020003: 'AMSハブの通信が異常です。ケーブルの接続がうまくいっていない可能性があります。'
   00x0700400000020004: 'フィラメントバッファ信号が異常です。スプリングが詰まっているか、フィラメントが絡まっている可能性があります。'
-  00x0700450000020001: 'フィラメントカッターセンサーが故障しています。センサーの接続が切れているか、損傷している可能性があります。'
+  00x0700450000020001: "フィラメントカッターセンサーに異常があります。コネクターが正しく差し込まれているか確認してください。"
   00x0700450000020002: 'フィラメントカッターの切断距離が大きすぎます。XYモーターがステップを失っている可能性があります。'
-  00x0700450000020003: 'フィラメントカッターハンドルがリリースされていません。ハンドルまたはブレードが詰まっている可能性があります。'
-  00x0700500000020001: 'AMS%sの通信が異常です。接続ケーブルを確認してください。'
+  00x0700450000020003: "フィラメントカッターのハンドルが戻っていません。ハンドルやブレードが引っかかっているか、フィラメントセンサーの接続に問題がある可能性があります。"
+  00x0700500000020001: "AMS %sの通信が異常です。接続ケーブルを確認してください。"
   00x0700510000030001: 'AMSが無効です。スプールホルダーからフィラメントをロードしてください。'
   00x0700550000010002: 'The PTFE tube is incorrectly connected between the toolhead and the buffer. Please connect the buffer''s top to the right extruder and the bottom to the left extruder.'
   00x0700550000010003: 'AMS %s was detected offline during the AMS initialization process.'
   00x0700550000010004: 'The binding between AMS %s and the extruder is incorrect. Please run the AMS Setup.'
   00x0700550000020001: 'A new AMS detected. Please set it up to check which extruder the AMS is connected to.'
   00x0700560000030001: 'AMS %s is undergoing dry cooling; please wait for it to cool down before operating.'
-  00x0700600000020001: 'AMS%sスロット%sが過負荷です。フィラメントが絡まっているか、スプールが詰まっている可能性があります。'
+  00x0700600000020001: "AMS %sのスロット%sが過負荷です。フィラメントが絡まっているか、フィラメントバッファが詰まっている可能性があります。"
   00x0700700000020001: 'Failed to pull out the AMS %s slot %s filament from the extruder. Possible cause: clogged extruder or broken filament inside the extruder.'
   00x0700700000020002: 'Failed to feed the AMS %s slot %s filament into the Toolhead. Possible cause: filament or spool stuck.'
   00x0700700000020003: 'Failed to extrude the filament. Possible cause: extruder or nozzle clog.'
@@ -722,7 +722,7 @@ ja-JP:
   00x07FF200000020001: '外部フィラメントがなくなりました。新しいフィラメントをロードしてください。'
   00x07FF200000020002: '外部フィラメントがありません。新しいフィラメントをロードしてください。'
   00x07FF200000020003: 'Filament remains were detected in the PTFE tube between the Auxiliary Extruder and the Toolhead. Please refer to the Wiki for removal instructions.'
-  00x07FF200000020004: 'スプールホルダーのフィラメントをエクストルーダーから引き抜いてください。'
+  00x07FF200000020004: "外部フィラメントをエクストルーダーから引き抜いてください。"
   00x07FF200000020008: 'The Auxiliary Extruder failed to unload the filament, possibly due to slippage caused by worn filament. Please pull out the filament manually, cut off the worn section, and try again.'
   00x07FF200000020009: 'Auxiliary extruder feeding failed, possibly due to a clogged filament tube or worn filament, causing the extruder to slip. Please remove the filament, clear the tube, trim the worn section, and try again.'
   00x07FF200000030007: 'Flushing the remaining filament between the Auxiliary Extruder and the Toolhead. Please wait.'
@@ -731,43 +731,43 @@ ja-JP:
   00x07FF700000020003: 'Please check if the filament is coming out of the nozzle. If not, gently push the material and try to extrude again.'
   00x07FF700000020009: 'Failure to feed material from the right extruder to the toolhead may be due to the filament not being gripped by the extruder or a loose PTFE tube between the extruder and the toolhead.'
   00x07FFA00000020001: 'The nozzle cold pull process has timed out. Please click '
-  00x0C00010000010001: 'マイクロライダー カメラがオフラインです。'
-  00x0C00010000010003: 'マイクロライダー 同期異常。'
-  00x0C00010000010004: 'マイクロライダー レンズが汚れています。'
-  00x0C00010000010005: 'マイクロライダー OTPパラメーター異常。'
+  00x0C00010000010001: "ツールヘッドカメラがオフラインです。ハードウェアの接続を確認してください。"
+  00x0C00010000010003: "ツールヘッドカメラとMCの同期に異常があります。プリンターを再起動してください。"
+  00x0C00010000010004: "ツールヘッドカメラのレンズが汚れているようです。レンズを清掃してください。"
+  00x0C00010000010005: "ツールヘッドカメラのパラメーターが異常です。カスタマーサポートにお問い合わせください。"
   00x0C0001000001000A: 'マイクロライダー LEDが壊れている可能性があります。'
   00x0C0001000001000B: 'Failed to calibrate Micro Lidar. Please make sure the calibration chart is clean and not obscured. Then, run machine calibration again.'
   00x0C00010000010009: 'チャンバーカメラが汚れています。'
-  00x0C0001000002000B: 'マイクロライダーのキャリブレーションに失敗しました。'
+  00x0C0001000002000B: "マイクロライダーのキャリブレーションに失敗しました。キャリブレーションチャートが汚れておらず、遮られていないことを確認してください。その後、プリンターのキャリブレーションを再実行してください。"
   00x0C0001000001000F: 'The Live View Camera calibration failed. Please restart the devices or update the firmware.'
   00x0C00010000010010: 'The Live View Camera calibration failed. Please check if the heatbed is clear and ensure the camera image is clear and dirt-free. After these steps, please recalibrate.'
   00x0C00010000010011: 'The Live View Camera calibration failed, please recalibrate. Ensure the build plate is empty, and the camera view is clear and properly oriented. Please contact customer support if repeated failures occur.'
   00x0C00010000010012: 'The Live View Camera calibration failed and the calibration result could not be saved. Please try recalibrating. If calibration fails repeatedly, please contact the customer support team.'
   00x0C00010000010013: 'The Live View Camera calibration failed and the Liveview camera serial number cannot be read. Please contact the customer support team.'
   00x0C00010000010018: 'BirdsEye Camera is not certified, and camera-related functions are invalid.'
-  00x0C00010000020002: 'マイクロライダー カメラが故障しています。'
-  00x0C00010000020006: 'マイクロライダー 外部パラメーター異常。'
-  00x0C00010000020007: 'マイクロライダー レーザーパラメーターのドリフト。'
-  00x0C00010000020008: 'チャンバーカメラがオフラインです。'
+  00x0C00010000020002: "ツールヘッドカメラに異常があります。印刷中にこの問題が何度も発生する場合は、カスタマーサポートにお問い合わせください。"
+  00x0C00010000020006: "ツールヘッドカメラのパラメーターが異常です。次回の印刷で流量キャリブレーションを有効にしてください。"
+  00x0C00010000020007: "マイクロライダーのレーザーパラメーターにずれが生じています。プリンターのキャリブレーションを再実行してください。"
+  00x0C00010000020008: "ライブビューカメラの画像を取得できませんでした。現在、スパゲッティ状の造形不良や排出シュート内の堆積を検出できません。"
   00x0C00010000020014: 'Nozzle Camera is malfunctioning. If this issue occurs multiple times during printing, please contact customer support.'
   00x0C00010000020017: 'Nozzle camera lens is dirty, which may affect the AI monitoring functionality. Please clean the surface of the nozzle camera lens as soon as possible.'
   00x0C0001000003000C: 'Nozzle Camera''s temperature is too high, causing the AI detection feature to pause. The feature will automatically resume once the temperature returns to normal.'
-  00x0C00020000010001: 'レーザーが点灯していません。'
-  00x0C00020000010005: '新しいマイクロライダーが検出されました。'
-  00x0C00020000020002: 'レーザーが太すぎます。'
-  00x0C00020000020003: 'レーザーが明るくありません。'
-  00x0C00020000020004: 'ノズルの高さが低すぎるようです。'
-  00x0C00020000020006: 'ノズルの高さが高すぎるようです。'
+  00x0C00020000010001: "高さ測定用レーザーが点灯していません。障害物がないか、ツールヘッドカメラのケーブルが緩んでいないか確認してください。"
+  00x0C00020000010005: "新しいマイクロライダーが検出されました。使用前にキャリブレーションページでキャリブレーションを実行してください。"
+  00x0C00020000020002: "水平レーザー線の幅が広すぎます。ヒートベッドが汚れていないか確認してください。"
+  00x0C00020000020003: "原点位置で水平レーザーの明るさが不足しています。このメッセージが繰り返し表示される場合は、ヒートベッドを清掃または交換してください。"
+  00x0C00020000020004: "ノズルの高さが低すぎるようです。ノズルが摩耗したり傾いたりしていないか確認してください。ノズルを交換した場合は、ライダーのキャリブレーションを再実行してください。"
+  00x0C00020000020006: "ノズルの高さが高すぎるようです。ノズルにフィラメントの残りが付着していないか確認してください。"
   00x0C00020000020007: 'The vertical laser is not lit. Please check if it''s covered or hardware connection has a problem.'
   00x0C00020000020008: 'The vertical laser line is too wide. Please check if the heatbed is dirty.'
   00x0C00020000020009: 'The vertical laser is not bright enough at homing position. Please clean or replace the heatbed if this message appears repeatedly.'
-  00x0C00030000010009: '最初のレイヤー検査モジュールが再起動しました。'
+  00x0C00030000010009: "最初のレイヤー検査モジュールが異常に再起動しました。検査結果が不正確な可能性があります。"
   00x0C0003000001000A: 'Your printer is in factory mode. Please contact Technical Support.'
-  00x0C00030000020001: 'フィラメントの露光計測に失敗しました。'
+  00x0C00030000020001: "この材料ではレーザーの反射が弱すぎるため、フィラメントの露光計測に失敗しました。最初のレイヤー検査が不正確な可能性があります。"
   00x0C00030000020002: '異常なライダーデータのため、最初のレイヤー検査が終了しました。'
   00x0C00030000020004: '現在の印刷ジョブでは最初のレイヤー検査はサポートされていません。'
-  00x0C00030000020005: '最初のレイヤー検査がタイムアウトしました。'
-  00x0C0003000002000C: 'ビルドプレートマーカーが検出されません。'
+  00x0C00030000020005: "最初のレイヤー検査が異常にタイムアウトしました。現在の検査結果が不正確な可能性があります。"
+  00x0C0003000002000C: "ビルドプレートの位置合わせマーカーが検出されませんでした。ビルドプレートが正しく位置合わせされているか確認してください。"
   00x0C0003000002000E: 'Your nozzle seems to be covered with jammed or clogged material.'
   00x0C0003000002000F: 'Parts skipped before first layer inspection; the inspection is not supported for the current print.'
   00x0C00030000020010: 'Foreign objects detected on heatbed; Please check and clean the heatbed.'
@@ -782,10 +782,10 @@ ja-JP:
   00x0C00030000020019: 'The Vision Encoder Plate is either not placed or incorrectly placed. Please ensure it is correctly positioned on the heatbed.'
   00x0C0003000002001C: 'Your nozzle seems to be covered with jammed or clogged material.'
   00x0C0003000002001D: 'Foreign object detection is not working, and images cannot be obtained. Please check the live camera connection.'
-  00x0C00030000030006: 'パージされたフィラメントが積み重なっています。'
-  00x0C00030000030007: '最初のレイヤーに欠陥がある可能性があります。'
-  00x0C00030000030008: 'スパゲッティ欠陥の可能性があります。'
-  00x0C0003000003000B: '最初のレイヤーを検査中。'
+  00x0C00030000030006: "パージされたフィラメントが排出シュートに堆積している可能性があります。シュートを確認して清掃してください。"
+  00x0C00030000030007: "最初のレイヤーに欠陥がある可能性が検出されました。最初のレイヤーの品質を確認し、印刷を停止するか判断してください。"
+  00x0C00030000030008: "スパゲッティ状の造形不良の可能性が検出されました。印刷品質を確認し、印刷を停止するか判断してください。"
+  00x0C0003000003000B: "最初のレイヤーを検査中です。しばらくお待ちください。"
   00x0C0003000003000D: 'Detected that the extruder may not be extruding normally. Please check and decide if printing should be stopped.'
   00x0C00030000030010: 'Your printer seems to be printing without extruding.'
   00x0C0003000003001A: 'Foreign object detection did not work, possibly due to manual interruption (e.g., tapping stop or opening the door in laser mode). You can ignore this if that''s the case. Otherwise, try restarting the printer or updating the firmware to restore the function.'
@@ -818,15 +818,15 @@ ja-JP:
   00x0C00040000030028: 'The Cutting Module offset calibration failed, which may result in inaccurate cuts. Please ensure the 80g white printer paper(letter paper thickness) is properly positioned and check whether the cutting blade tip is worn.'
   00x1200100000010001: 'The AMS %s slot %s motor has slipped. The extrusion wheel may be malfunctioning, or the filament may be too thin.'
   00x1200100000010003: 'The AMS %s slot %s motor torque control is malfunctioning. The current sensor may be faulty.'
-  00x1200100000020002: 'AMS%sスロット%sモーターが過負荷です。フィラメントが絡まっているか、詰まっている可能性があります。'
-  00x1200200000020001: 'AMS%sスロット%sのフィラメントがなくなりました。'
+  00x1200100000020002: "AMS %sのスロット%sのモーターが過負荷です。フィラメントが絡まっているか、詰まっている可能性があります。"
+  00x1200200000020001: "AMS %sのスロット%sのフィラメントがなくなりました。新しいフィラメントを挿入してください。"
   00x1200200000020002: 'AMS %s slot %s is empty; please insert a new filament.'
   00x1200200000020003: 'AMS %s slot %s filament may be broken in the PTFE tube.'
   00x1200200000020004: 'AMS %s slot %s filament may be broken in the tool head.'
   00x1200200000020005: 'AMS %s slot %s filament has run out, and purging the old filament went abnormally; please check to see if filament is stuck in the toolhead.'
-  00x1200200000020006: 'AMS%sスロット%sのフィラメントの押し出しに失敗しました。エクストルーダーが詰まっているか、フィラメントが薄すぎてエクストルーダーが滑っている可能性があります。'
+  00x1200200000020006: "AMS %sのスロット%sのフィラメントの押し出しに失敗しました。エクストルーダーが詰まっているか、フィラメントが細すぎてエクストルーダーが滑っている可能性があります。"
   00x1200200000030001: 'AMS %s slot %s filament has run out. Purging the old filament; please wait.'
-  00x1200200000030002: 'AMS%s Slot%s filament has run out and automatically switched to the slot with the same filament.'
+  00x1200200000030002: "AMS %sのスロット%sのフィラメントがなくなり、同じフィラメントがあるスロットに自動的に切り替わりました。"
 #NOTIFY END
 
 #CONTROL
@@ -839,7 +839,7 @@ ja-JP:
   00x1200500000020001: 'AMS %s communication is abnormal; please check the connection cable.'
   00x1200510000030001: 'AMS is disabled; please load filament from spool holder.'
   00x1200700000010001: 'AMS %s Filament speed and length error: The slot %s filament odometry may be faulty.'
-  00x1200800000020001: 'AMS%sスロット%sフィラメントが絡まっているか、詰まっている可能性があります。'
+  00x1200800000020001: "AMS %sのスロット%sのフィラメントが絡まっているか、詰まっている可能性があります。"
   00x12FF200000020001: 'Filament at the spool holder has run out; please insert a new filament.'
   00x12FF200000020002: 'Filament on the spool holder is empty; please insert a new filament.'
   00x12FF200000020004: 'Please pull the filament on the spool holder out from the extruder.'
@@ -1118,10 +1118,7 @@ ja-JP:
   tip_account_not_reg: 'ログインに失敗しました。このアカウントは登録されていません。'
   tip_password_incorrect: 'ログインに失敗しました。パスワードを確認してください。'
   tip_network_error: 'ログインに失敗しました。ネットワークを確認してください。'
-  tip_login_ok: |
-    クラウドログインに成功しました！
-    
-    既存のプリンターをすべてクラウドモードに変換しますか？「LANモード」を使用していない場合にのみ「はい」を選択してください。「LANモード」を使用している場合は、クラウドに手動で各プリンターを追加する方がよいです。
+  tip_login_ok: "クラウドログインに成功しました！\n\n既存のプリンターをすべてクラウドモードに変換しますか？「LANモード」を使用しているプリンターがない場合にのみ「はい」を選択してください。「LANモード」を使用しているプリンターがある場合は、モード設定を変更して各プリンターを手動でクラウドに追加してください。\n"
   tip_account_sync_ok: 'プリンターは正常にクラウドモードに変換されました。複数デバイスページで各プリンターの現在のモードステータスを確認できます。'
   tip_account_sync_error: '一部のプリンターをクラウドモードに変換できませんでした。WiFiおよびクラウドモードの設定を確認して再試行してください。'
   tip_account_sync_zero: '現在のアカウントにはクラウドプリンターがありません。このアカウントにプリンターを追加し、再度ログインしてください。'
@@ -1161,7 +1158,7 @@ ja-JP:
   tip_group_printer_disconnected: 'プリンター%d：%sが切断されました。'
   tip_group_printer_connecting: 'プリンター%d：%sが接続中です。'
   tip_group_printer_printing: 'プリンター%d：%sが印刷中です。'
-  tip_group_printer_temp_too_high: 'プリンター%d：%s %d ℃.'
+  tip_group_printer_temp_too_high: "プリンター%d：%sのホットエンド温度は%d ℃です。"
   tip_group_printer_file_config: '%sファイルを印刷しますか？有効にする必要がある印刷機能を選択してください。'
   tip_group_power_off: 'このグループ内のプリンターの電源をオフにしますか？'
   tip_group_reset_power_usage: 'グループ内にバインドされているPWRプリンターの電力使用量をクリアしますか？'
@@ -1202,6 +1199,8 @@ ja-JP:
   t_printer: 'プリンターリーダー：'
   t_power_wifi: 'WiFi SSID：'
   t_power_usb_follow: 'USB 1フォロープリンターライト：'
+  t_power_usbc_follow: "Type-C 1をプリンター照明に連動:"
+  t_off_when_fire: "火災時にシャットダウン:"
   t_usb_config_off: 'オフ'
   t_usb_config_on: 'オン'
   t_must_high: '入力値は%ldより大きくなければなりません'
@@ -1218,6 +1217,9 @@ ja-JP:
   t_power_off_all: 'グループ内のPWRにバインドされたプリンターの電源を切りますか？'
   t_pwr_has_been_bind: 'このPWRはプリンター%sにバインドされています。続行する前にバインドを解除してください。'
   tip_pwr_max: 'Panda Touchは現在、最大%d個のPanda PWRを接続できます。'
+  tip_pwr_auth_required: "PWRを認証できません。リセットまたは再ペアリングした場合は、ここでもう一度関連付けてください。"
+  tip_pwr_connect_failed: "接続に失敗しました。デバイスの状態とネットワークを確認して、もう一度お試しください。"
+  tip_pwr_command_failed: "設定に失敗しました。デバイスの状態とネットワークを確認して、もう一度お試しください。"
   t_power_off_after_printing: '印刷後の自動電源オフ'
   tip_change_reboot: 'より良い速度体験のためには再起動が必要です。続行しますか？'
   t_multi_print_heat_delay: 'マルチ印刷ヒート遅延'
@@ -1234,6 +1236,7 @@ ja-JP:
   tip_error_code: 'コードが存在しないか期限切れです。新しい認証コードを再取得してください。'
   tip_error_send_code: 'コードの送信に失敗しました。インターネット接続を確認してください。'
   tip_loading_thumbnail: 'Loading data from printer. Please wait a second.'
+  tip_current_print_not_skippable: "現在の印刷ジョブではオブジェクトのスキップを利用できません。"
   t_sd_enhanced_load_thumbnails: 'Enhanced thumbnail display'
   tip_enhanced_load_effect: 'start printing from USB stick or click sd-card panel will cause a long delay and it will takes effect after reboot, continue?'
   tip_not_higher: 'Not higher than %d.'
@@ -1257,3 +1260,19 @@ ja-JP:
    Alternately, you can roll back to an earlier firmware version using the bambu handy app.
   tip_firmware_incompatible_reduced: '読み取り専用モードです。完全に制御するにはLAN-only developer modeに切り替えるか、プリンターファームウェアを以前のバージョンに戻してください。'
 # AUTO-FILLED MISSING KEYS END
+  print_plate_select: "プレートを選択"
+  print_plate_item: "プレート%u"
+  print_plate_read_error: "このファイル内の印刷可能なプレートを判別できないため、印刷を続行できません。"
+  print_plate_source_changed: "ファイルの取得元が変更されました。ファイルを開き直してください。"
+  print_plate_too_many: "このファイルに含まれる印刷可能なプレート数が、Panda Touchの対応上限を超えています。"
+  print_plate_memory_error: "プレート選択画面を開くためのメモリーが不足しています。"
+  print_plate_group_unsupported: "プリンターのストレージから複数プレートのファイルを印刷するには、単一プリンター制御に切り替えてください。"
+  tip_printer_save_failed: "プリンター設定を保存できませんでした。入力値とデバイスの関連付けを確認してください。PWRが処理中の場合は、少し待ってからもう一度お試しください。"
+  tip_pwr_unbind_failed: "関連付けを解除できませんでした。関連付けは維持されています。少し待ってからもう一度お試しください。"
+  ftps_cache_title: "サムネイルをUSBにキャッシュ"
+  ftps_cache_enable: "印刷ファイルのプレビューと情報をUSBドライブにキャッシュしますか？確認すると設定が保存され、デバイスが再起動します。"
+  ftps_cache_disable: "印刷ファイルのプレビューと情報のUSBキャッシュを停止しますか？確認すると設定が保存され、デバイスが再起動します。"
+  ftps_cache_insert: "先にUSBドライブを挿入してください。"
+  ftps_cache_read_only: "書き込み可能なUSBドライブを使用してください。"
+  ftps_cache_failed: "キャッシュに失敗しました。USBドライブを確認してください。"
+  ftps_cache_checking: "USBドライブを確認中…"

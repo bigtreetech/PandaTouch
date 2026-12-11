@@ -18,13 +18,13 @@ If you are not sure how to use the update tool, refer to the official BIGTREETEC
 
 ## 📥 Where to Download
 
-Firmware for **v1.0.8.0 and later** will be published on the GitHub Releases page.
+Firmware for **v1.0.8.0 and later** is published on the GitHub Releases page.
 
 👉 Access it here:
 
 [https://github.com/bigtreetech/PandaTouch/releases](https://github.com/bigtreetech/PandaTouch/releases)
 
-<img src="https://raw.githubusercontent.com/bigtreetech/PandaTouch/master/img/how_to_download_release.gif" width="700" alt="How to download release files">
+<img src="../img/how_to_download_release.gif" width="700" alt="How to download release files">
 
 Each release contains at least:
 
@@ -32,6 +32,12 @@ Each release contains at least:
 * `xx-XX.img`
 
 ✅ Please make sure to download **both files**.
+
+Choose the BIN and IMG from the **same release**. Select one language IMG, or the default IMG if that release provides it. Language IMG files already include the base graphics and fonts. See the [translation guide](../Translation/README.md) for language packs and translation contributions.
+
+Download the files listed under **Assets**. The automatically generated **Source code** archives are not the ready-to-install firmware files.
+
+Printing screensaver font packages, when supported by your firmware, are loaded from a USB drive and are separate from UI language IMG files. You can request additional languages or characters through [GitHub Issues](https://github.com/bigtreetech/PandaTouch/issues/new).
 
 ---
 
